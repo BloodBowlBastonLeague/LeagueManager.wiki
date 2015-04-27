@@ -1,3 +1,25 @@
 
-* Test
-** test
+* Page Principale (alpha)
+** Compétitions (alpha)
+*** Classement (alpha)
+*** Calendrier (alpha)
+**** Match (alpha)
+**** Equipes (Beta)
+**** Joueurs (Beta)
+**** Coachs (Beta)
+*** Krok Mork 
+** Ligue (alpha)
+*** Présentation (alpha)
+*** Histoire (alpha)
+*** Règlement (alpha)
+*** BB City (beta)
+*** Nous Rejoindre (beta)
+** Archives (post prod)
+*** Hall of Fame (post prod)
+**** Equipes Championnes (post prod)
+**** Stars (post prod)
+**** Coachs Champions (post prod)
+**** Compétitions passées (post prod)
+***** Classements (post prod)
+***** Calendrier (post prod)
+***** etc (voir compétitions)
