@@ -1,0 +1,44 @@
+Le League Manager se présente sous la forme d'un site d'information sportive, à mi chemin entre le site d'info pur et le site d'une ligue.
+
+== UI ==
+
+=== Barre de navigation ===
+La barre de navigation est simple. Elle comporte des liens simples vers des élements extérieurs du forum, le menu utilisateur, et le retour à l'accueil
+
+* Titre (acceuil)
+* Forum (ouvre le forum)
+* Jouer (lance le jeu)
+* Mumble (affiche le nombre de connectés)
+** Liste des connectés
+** Lancer
+* Utilisateur / Login
+** Authentification
+** Ma fiche
+** Mes équipes
+** Mes signatures
+** Mon calendrier
+** Déconnexion
+
+=== Pages ===
+Les pages sont des grands menus avec des encarts et des apercus des modules et sous pages accessibles.
+4 pages principales sont prévues : 
+# Accueil / actualités
+# Compétition
+# Ligue
+# Archives
+
+D'autres pages secondaires seront créées en associant des modules (par exemple la page équipe affichera les modules : classements, équipes, coach, et joueur)
+
+=== Modules ===
+Ce sont des éléments autonomes, appelés dans des pages :
+* Article
+* Equipe
+* Coach
+* Joueur
+* Match
+* Calendrier
+* Classement
+* Podium 
+* Confrontations
+
+
