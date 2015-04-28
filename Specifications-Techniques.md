@@ -13,6 +13,7 @@ OVH ne maintient plus les versions de php inférieures à 5.3 et symfony requier
 Le site sera développé avec le framework [symfony](http://symfony.com/download) et suivra les upgrades stables ainsi que celles nécessaires aux besoins techniques de certains développements. La version minimum de php nécessaire est à priori la 5.3.3.
 ### Liens
 [Tutoriel Symfony](http://openclassrooms.com/courses/developpez-votre-site-web-avec-le-framework-symfony2)
+
 [Bundles Symfony 2](http://knpbundles.com/) ; les bundles sont des modules qui permettent de s'éviter un tas de développements.
 
 ## Versionning
