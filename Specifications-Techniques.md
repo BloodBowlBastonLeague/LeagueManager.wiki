@@ -15,6 +15,9 @@ Le versionning du code du site sera fait avec git sur github. Le compte partagé
 Les développements seront fait en local en installant le site. (si possible)
 [Tutoriel Symfony](http://openclassrooms.com/courses/developpez-votre-site-web-avec-le-framework-symfony2)
 
+Pour lancer le serveur en local
+`php app/console server:run`
+
 ## Forum
 La nouvelle version du forum sera du phpBB avec sessions utilisateurs partagées entre le site et le forum.
 
