@@ -27,4 +27,6 @@ Pour lancer le serveur en local
 
 ## Forum
 La nouvelle version du forum sera du phpBB avec sessions utilisateurs partagées entre le site et le forum.
+phpBB 3.1 requiert la version PHP 5.3.3 ainsi que mySQL 3.23.
+phpBB 3.1 propose une intégration avec Symfony -> Point à étudier
 
