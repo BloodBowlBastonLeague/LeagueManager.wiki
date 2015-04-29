@@ -7,3 +7,5 @@
 - [Documentation Symfony Routes](http://symfony.com/fr/doc/current/book/routing.html)
 
 - [Définition de l'objet Request](http://api.symfony.com/2.5/Symfony/Component/HttpFoundation/Request.html)
+
+- [Personnaliser page d'erreur](http://openclassrooms.com/courses/developpez-votre-site-web-avec-le-framework-symfony2/personnaliser-les-pages-d-erreur)
