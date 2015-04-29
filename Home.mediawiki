@@ -2,7 +2,7 @@ El LiguoManagero Wiki !
 
 [[Concept-général|Concept général]]  
 
-[[Arborescence|Arborescence]]
+[[Plan-du-site|Plan du site]]
 
 [[Specifications-Techniques|Spécifications Techniques]]
 
