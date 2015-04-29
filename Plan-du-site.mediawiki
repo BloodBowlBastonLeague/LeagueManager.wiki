@@ -6,7 +6,7 @@
 **** [[Equipes|Equipes]] (Beta)
 **** [[Joueurs|Joueurs]] (Beta)
 **** [[Coachs|Coachs]] (Beta)
-*** [[Krok-Mork|Krok Mork (post prod)
+*** [[Krok-Mork|Krok Mork]] (post prod)
 ** [[Ligue|Ligue]] (alpha)
 *** [[Presentation|Présentation]] (alpha)
 *** [[Histoire|Histoire]] (alpha)
