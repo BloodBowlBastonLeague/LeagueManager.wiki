@@ -11,10 +11,11 @@ L'enregistrement des matchs doit être possible.
 
 La présentation de la ligue ainsi que de son histoire et de son réglement seront également disponible.
 
+== Beta ==
+La Beta devra être l'équivalent du site V1, et permettre de valider le passage production.
+
 '''Date limite : ?'''
 
-== Beta ==
-La Beta devra être l'équivalent du site V1, et permettre de valider le passage production
 === Description fonctionnelle ===
 Cette version intègre les fonctionnalités de la version Alpha auxquelles s'ajoutent : 
 * La visualisation en détails des équipes, des joueurs, et des coachs.  
