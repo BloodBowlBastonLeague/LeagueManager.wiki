@@ -1,0 +1,28 @@
+La roadmap est amenée à être réévaluée régulièrement, au fur et à mesure de l'avancement du projet
+
+== Alpha ==
+Ce première étape est un MVP (Minimum Viable Product), il doit permettre de réaliser les actions basiques pour le suivi d'une compétitions. Cela permettra d'avoir un outils uutilisable par les commis si le site n'est pas prés dans les temps.
+
+'''Date limite : ?'''
+
+=== Description fonctionnelle ===
+La page d'accueil présente les compétitions en cours. Pour chaque compétition, on présente le classement, le calendrier. Il est possible de zoomer un match.
+L'enregistrement des matchs doit être possible.
+
+La présentation de la ligue ainsi que de son histoire et de son réglement seront également disponible.
+
+'''Date limite : ?'''
+
+== Beta ==
+La Beta devra être l'équivalent du site V1, et permettre de valider le passage production
+=== Description fonctionnelle ===
+Cette version intègre les fonctionnalités de la version Alpha auxquelles s'ajoutent : 
+* La visualisation en détails des équipes, des joueurs, et des coachs.  
+* Les encarts "actualités"
+* Login en utilisant phpBB
+
+== Production ==
+=== Description fonctionnelle ===
+
+== Post-Production ==
+=== Description fonctionnelle ===
