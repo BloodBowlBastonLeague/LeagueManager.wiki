@@ -1,0 +1,27 @@
+== Description fonctionelle ==
+
+Cette page présente la ligue au visiteur. Elle contient : 
+# Une présentation
+# L'histoire de la ligue
+# Le règlement
+# Divers articles sur la ligue 
+## BloodBowl City
+## L'administratorum
+## les admins (1 fiche par admin)
+## le rôle des commis
+## Autres... (équipes ou coachs mythiques)
+# Un encart pour le recrutement
+
+Les articles sont tronqués, mais chacun peut être ouvert dans une page dédiée (popup) via un bouton "En savoir plus..."
+Les articles "Divers" sont présentés dans un encadré spécifique. Chaque visite sur la page relance une recherche aléatoire d'article.
+
+Note : la mise en page des articles en page principale, encadré, et pleine page doit être discuté.
+
+=== Maquette ===
+
+==== Présentation de la ligue ====
+[[File:http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Ligue_1.png|Frame]]
+
+==== Article ====
+[[File:http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Article_1.png|Frame]]
+
