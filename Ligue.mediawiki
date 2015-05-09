@@ -21,9 +21,9 @@ Note : la mise en page des articles en page principale, encadré, et pleine page
 
 ==== Présentation de la ligue ==== 
 
-[[File:http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Ligue_1.png|800px]]
+[[http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Ligue_1.png]]
 
 ==== Article ==== 
 
-[[File:http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Article_1.png|800px]]
+[[http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Article_1.png]]
 
