@@ -11,10 +11,28 @@ Cette page présente la compétition sélectionnée par le visiteur. Elle contie
 
 Les articles sont tronqués, mais chacun peut être ouvert dans une page dédiée (popup) via un bouton "En savoir plus..."
 
-Note : la mise en page des articles en page principale, encadré, et pleine page doit être discuté.
-
 === Maquette ===
 
 [[http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Competition_1.png]]
 
+==== 1. Classement ====
+Le classement affiche les informations suivantes :
+* Position
+* Nom d'équipe
+* Points
+* Victoires
+* Nuls
+* Défaites
+* Différence de TD
+* Différence de blessures
 
+Un clic sur une équipe permet d'ouvrir sa fiche en pleine page.
+
+==== 2. Calendrier ====
+Le calendrier affiche l'intégralité de la saison, mais est positionné pour affiché la journée en cours en premier.
+
+==== 3. Articles ====
+l'affiche de la semaine : affiche les équipes et une annonce d'un match non joué de la journé en cours
+Résultat/rapport de match : affiche le score et le début du résumé d'un match de la journée en cours ayant déjà eu lieu
+Equipe : photo et début de la présentation d'une équipe
+Coach : photo et début de la présentation d'un coach
