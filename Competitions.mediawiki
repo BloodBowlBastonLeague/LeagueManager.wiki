@@ -1,0 +1,20 @@
+== Description fonctionelle ==
+
+Cette page présente la compétition sélectionnée par le visiteur. Elle contient : 
+* Le classement
+* Le calendrier des matchs
+* Un article divers (aléatoire) pouvant présenter
+** l'affiche de la semaine (match)
+** Un résultat/rapport de match
+** une équipe
+** un coach
+
+Les articles sont tronqués, mais chacun peut être ouvert dans une page dédiée (popup) via un bouton "En savoir plus..."
+
+Note : la mise en page des articles en page principale, encadré, et pleine page doit être discuté.
+
+=== Maquette ===
+
+[[http://chimaylechat.free.fr/BBBL/LeagueManager/BBBL_Competition_1.png]]
+
+
