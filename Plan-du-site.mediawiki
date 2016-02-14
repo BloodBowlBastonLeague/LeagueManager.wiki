@@ -1,24 +1,29 @@
 * [[Page-Principale|Page Principale]] (alpha)
-** [[Competitions|Compétitions]] (alpha)
-*** [[Classement|Classement]] (alpha)
-*** [[Calendrier|Calendrier]] (alpha)
-**** [[Match|Match]] (alpha)
-**** [[Equipes|Equipes]] (Beta)
-**** [[Joueurs|Joueurs]] (Beta)
-**** [[Coachs|Coachs]] (Beta)
-*** [[Krok-Mork|Krok Mork]] (post prod)
-** [[Ligue|Ligue]] (alpha)
-*** [[Presentation|Présentation]] (alpha)
-*** [[Histoire|Histoire]] (alpha)
-*** [[Règlement|Règlement]] (alpha)
-*** [[BB-City|BB City]] (beta)
-*** [[Nous-Rejoindre|Nous Rejoindre]] (beta)
-** [[Archives|Archives]] (post prod)
-*** [[Hall-of-Fame|Hall of Fame]] (post prod)
-**** [[Equipes-Championnes|Equipes Championnes]] (post prod)
-**** [[Stars|Stars]] (post prod)
-**** [[Coachs-Champions|Coachs Champions]] (post prod)
-**** [[Competitions-passees|Compétitions passées]] (post prod)
-***** [[Classements|Classements]] (post prod)
-***** [[Calendrier|Calendrier]] (post prod)
+
+** [[Competitions|Compétitions]]
+*** [[Classement|Classement]]
+**** [[Equipes|Equipes]]
+**** [[Joueurs|Joueurs]]
+**** [[Coachs|Coachs]]
+*** [[Calendrier|Calendrier]]
+**** [[Match|Match]]
+***** [[Statistiques-Match|Statistiques générales]]
+***** [[Statistiques-Joueurs|Statistiques joueurs]]
+*** [[Leader-Boards|Leader Boards]] (juin)
+*** [[Krok-Mork|Krok Mork]] (juin)
+
+** [[Ligue|Ligue]]
+*** [[Presentation|Présentation]]
+*** [[Histoire|Histoire]]
+*** [[Saison-Régulière|Saison Régulière]]
+*** [[Règlement|Règlement]]
+*** [[Nous-Rejoindre|Nous Rejoindre]]
+** [[Archives|Archives]] (automne)
+*** [[Hall-of-Fame|Hall of Fame]] (automne)
+**** [[Equipes-Championnes|Equipes Championnes]] (automne)
+**** [[Stars|Stars]] (automne)
+**** [[Coachs-Champions|Coachs Champions]] (automne)
+**** [[Competitions-passees|Compétitions passées]] (automne)
+***** [[Classements|Classements]] (automne)
+***** [[Calendrier|Calendrier]] (automne)
 ***** [[etc]] (voir compétitions)
